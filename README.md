@@ -98,5 +98,5 @@ ORDER BY 1;
 
 ## Tools and contributions
 
-I used PostgreSQL and pgAdmin to clean the data and run the analysis. I changed the grouping from application ID to role type and standardised the paid and unpaid labels. ChatGPT helped debug the SQL, supplied the equivalent reply query above, drafted the documentation and generated the charts with Python and ReportLab.
+I used PostgreSQL and pgAdmin to clean the data and run the analysis. I changed the grouping from application ID to role type and standardised the paid and unpaid labels. ChatGPT helped me to drafted the documentation and generated the charts with Python and ReportLab.
 
